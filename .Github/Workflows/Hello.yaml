@@ -1,9 +1,9 @@
-# Workflow
+
+      # Workflow
 # Should Have Name
 name: hello
 
-on:
-  workflow_dispatch: 
+on: push
 
 # Jobs
 # Should be inside the workflow
